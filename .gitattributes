@@ -1,0 +1,3 @@
+*.rkt linguist-language=Racket
+README.md linguist-documentation
+
