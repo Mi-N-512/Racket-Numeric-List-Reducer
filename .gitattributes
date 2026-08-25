@@ -1,3 +1,2 @@
-*.rkt linguist-language=Racket
+*.rkt linguist-detectable=true linguist-language=Racket
 README.md linguist-documentation
-
